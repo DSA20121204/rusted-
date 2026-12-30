@@ -26,7 +26,7 @@ function ff() {
       },
     );
 }
-function xoc() {
+function meca() {
   document
     .querySelectorAll(".do")
     .forEach(
@@ -41,20 +41,108 @@ function xoc() {
         value.style.display = "block";
       },
     );
+  document
+    .querySelectorAll(".Omodos")
+    .forEach(
+      (value, index) => {
+        value.style.display = "none";
+      },
+    );
+  document
+    .querySelectorAll(".ktop")
+    .forEach(
+      (value, index) => {
+        value.style.display = "none";
+      },
+    );
 }
-function y() {
+function terrestre() {
   document
     .querySelectorAll(".do")
     .forEach(
       (value, index) => {
         value.style.display = "block";
-        document
-          .querySelectorAll(".meca")
-          .forEach(
-            (value, index) => {
-              value.style.display = "none";
-            },
-          );
+      },
+    );
+  document
+    .querySelectorAll(".meca")
+    .forEach(
+      (value, index) => {
+        value.style.display = "none";
+      },
+    );
+  document
+    .querySelectorAll(".Omodos")
+    .forEach(
+      (value, index) => {
+        value.style.display = "none";
+      },
+    );
+  document
+    .querySelectorAll(".ktop")
+    .forEach(
+      (value, index) => {
+        value.style.display = "none";
+      },
+    );
+}
+function Omodos() {
+  document
+    .querySelectorAll(".Omodos")
+    .forEach(
+      (value, index) => {
+        value.style.display = "block";
+      },
+    );
+  document
+    .querySelectorAll(".do")
+    .forEach(
+      (value, index) => {
+        value.style.display = "none";
+      },
+    );
+  document
+    .querySelectorAll(".meca")
+    .forEach(
+      (value, index) => {
+        value.style.display = "none";
+      },
+    );
+  document
+    .querySelectorAll(".ktop")
+    .forEach(
+      (value, index) => {
+        value.style.display = "none";
+      },
+    );
+}
+function ztop() {
+  document
+    .querySelectorAll(".ktop")
+    .forEach(
+      (value, index) => {
+        value.style.display = "block";
+      },
+    );
+  document
+    .querySelectorAll(".meca")
+    .forEach(
+      (value, index) => {
+        value.style.display = "none";
+      },
+    );
+  document
+    .querySelectorAll(".do")
+    .forEach(
+      (value, index) => {
+        value.style.display = "none";
+      },
+    );
+  document
+    .querySelectorAll(".Omodos")
+    .forEach(
+      (value, index) => {
+        value.style.display = "none";
       },
     );
 }

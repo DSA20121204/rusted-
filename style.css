@@ -7,15 +7,6 @@ body {
   color: #e6e8e3; /* texto general */
 }
 
-h1,
-h2,
-h3,
-h4,
-h5 {
-  margin-top: 0;
-  color: black;
-}
-
 #q {
   background-color: #5a1a1a;
   color: black;
@@ -53,6 +44,10 @@ h5 {
   background-color: #333;
   color: black;
   box-shadow: inset 1px 1px 0 #777;
+  background-color: #4f7d3a;
+  color: #ffffff;
+  border: 1px solid #7aa862;
+  box-shadow: inset 0 0 6px #7aa862;
 }
 
 #www1 {
@@ -75,17 +70,17 @@ h5 {
   line-height: 1.4;
 }
 
-
-
 button {
   padding: 6px 12px;
   border-radius: 2px;
-  border: 1px solid #888;
+
   cursor: pointer;
   font-size: 13px;
-  background-color: #333;
-  color: black;
-  box-shadow: inset 1px 1px 0 #777;
+
+  background-color: #4f7d3a;
+  color: #ffffff;
+  border: 1px solid #7aa862;
+  box-shadow: inset 0 0 6px #7aa862;
 }
 
 .dsa {
@@ -123,16 +118,58 @@ h4,
 h5 {
   color: #9ccc65;
 }
+
 button {
   background-color: #4f7d3a;
   color: #ffffff;
   border: 1px solid #7aa862;
   box-shadow: inset 0 0 6px #7aa862; /* brillo interior */
 }
-#q,.do{background-color: #1f2a30; /* antes #5a1a1a */
+
+#q,
+.do {
+  background-color: #1f2a30; /* antes #5a1a1a */
   color: #e6e8e3;
   color: #e6e8e3; /* texto de las tarjetas */
 }
-#www1{
+
+#www1 {
   color: #9ccc65;
+}
+
+.Omodos {
+  display: none;
+  background-color: #1f2a30;
+  color: #e6e8e3;
+  padding: 18px;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 350px;
+  margin: 15px auto;
+  text-align: left;
+  line-height: 1.4;
+}
+
+.dsa {
+  background-color: #4f7d3a;
+}
+
+.pinga {
+  background-color: #4f7d3a;
+  color: #ffffff;
+  border: 1px solid #7aa862;
+  box-shadow: inset 0 0 6px #7aa862;
+}
+
+.ktop {
+  display: none;
+  background-color: #1f2a30;
+  color: #e6e8e3;
+  padding: 18px;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 350px;
+  margin: 15px auto;
+  text-align: left;
+  line-height: 1.4;
 }

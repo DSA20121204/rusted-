@@ -23,8 +23,12 @@ function ff() {
     .forEach(
       (cam, index) => {
         cam.style.display = "inline-block";
+        
       },
     );
+    document.querySelectorAll('.x').forEach((value, index) => {
+      value.style.display = "block";
+    })
 }
 function meca() {
   document
@@ -146,3 +150,7 @@ function ztop() {
       },
     );
 }
+
+
+
+

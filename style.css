@@ -1,5 +1,4 @@
-* {
-  box-sizing: border-box;
+*{ box-sizing: border-box;
 }
 
 body {
@@ -171,5 +170,21 @@ button {
   max-width: 350px;
   margin: 15px auto;
   text-align: left;
+  line-height: 1.4;
+}
+.o{display: none;}
+.dsa{
+  margin-bottom: 12px;
+}
+.x{
+  display:none ;
+  background-color: #1f2a30;
+  color: #e6e8e3;
+  padding: 18px;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 350px;
+  margin: 15px auto;
+  text-align: center;
   line-height: 1.4;
 }
